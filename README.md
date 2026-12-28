@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** forked from [parham-box/EMSE-LADEX](https://github.com/parham-box/EMSE-LADEX) on December 28, 2026, at 18:45:27 EST (23:45:27 UTC), at commit [`b515ca1`](https://github.com/parham-box/EMSE-LADEX/commit/b515ca1bf20e).
+>
+> **Paper:** Parham Khamsepour, Mark Cole, Ish Ashraf, Dayuan Tan, Sandeep Puri, Mehrdad Sabetzadeh, Shiva Nejati. "The Impact of Critique on LLM-Based Model Generation from Natural Language: The Case of Activity Diagrams". Empirical Software Engineering (EMSE) 32(1): 12, 2027.
+
 # The Impact of Critique on LLM-Based Model Generation from Natural Language: The Case of Activity Diagrams
 
 ## Abstract
